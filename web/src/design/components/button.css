@@ -1,0 +1,141 @@
+.hogar-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1.5px solid transparent;
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  transition:
+    background-color 150ms ease-out,
+    border-color 150ms ease-out,
+    color 150ms ease-out,
+    transform 150ms ease-out;
+}
+
+.hogar-button--lg {
+  min-height: 48px;
+  padding: 0 24px;
+  font-size: 16px;
+}
+
+.hogar-button--md {
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 15px;
+}
+
+/* Primary */
+
+.hogar-button--primary {
+  color: var(--color-soft-paper);
+  background: var(--color-forest-ink);
+  border-color: var(--color-forest-ink);
+}
+
+.hogar-button--primary:hover:not(:disabled) {
+  background: #1D3D31;
+  border-color: #1D3D31;
+}
+
+/* Secondary */
+
+.hogar-button--secondary {
+  color: #FFFFFF;
+  background: var(--color-persimmon-deep);
+  border-color: var(--color-persimmon-deep);
+}
+
+.hogar-button--secondary:hover:not(:disabled) {
+  background: #963719;
+  border-color: #963719;
+}
+
+/* Outline */
+
+.hogar-button--outline {
+  color: var(--color-forest-ink);
+  background: transparent;
+  border-color: var(--color-forest-ink);
+}
+
+.hogar-button--outline:hover:not(:disabled) {
+  background: var(--color-warm-ivory);
+}
+
+/* Text */
+
+.hogar-button--text {
+  min-height: 40px;
+  padding: 0 8px;
+  color: var(--color-forest-ink);
+  background: transparent;
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hogar-button--text:hover:not(:disabled) {
+  color: var(--color-persimmon-deep);
+}
+
+/* Danger */
+
+.hogar-button--danger {
+  color: #FFFFFF;
+  background: var(--color-error);
+  border-color: var(--color-error);
+}
+
+.hogar-button--danger:hover:not(:disabled) {
+  background: #842121;
+  border-color: #842121;
+}
+
+/* Interaction states */
+
+.hogar-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.hogar-button:focus-visible {
+  outline: 3px solid var(--color-lime-cream);
+  outline-offset: 3px;
+}
+
+.hogar-button:disabled {
+  color: var(--color-muted);
+  background: var(--color-neutral-fill);
+  border-color: var(--color-neutral-fill);
+  cursor: not-allowed;
+  transform: none;
+}
+
+.hogar-button__spinner {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: hogar-button-spin 700ms linear infinite;
+}
+
+@keyframes hogar-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hogar-button {
+    transition: none;
+  }
+
+  .hogar-button__spinner {
+    animation-duration: 1.5s;
+  }
+}

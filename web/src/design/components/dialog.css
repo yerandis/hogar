@@ -1,0 +1,125 @@
+
+.hogar-dialog {
+  width: min(560px, calc(100% - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  color: var(--color-charcoal-plum);
+  background: var(--color-soft-paper);
+  border: 1px solid var(--color-border-decorative);
+  border-radius: 12px;
+  font-family: var(--font-sans);
+  overscroll-behavior: contain;
+}
+
+.hogar-dialog--sm {
+  width: min(420px, calc(100% - 32px));
+}
+
+.hogar-dialog--md {
+  width: min(560px, calc(100% - 32px));
+}
+
+.hogar-dialog--lg {
+  width: min(760px, calc(100% - 32px));
+}
+
+.hogar-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.hogar-dialog::backdrop {
+  background: rgb(52 45 53 / 55%);
+}
+
+.hogar-dialog__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 24px 16px;
+}
+
+.hogar-dialog__heading {
+  min-width: 0;
+}
+
+.hogar-dialog__title {
+  margin: 0;
+  color: var(--color-forest-ink);
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.hogar-dialog__description {
+  margin: 8px 0 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.hogar-dialog__close {
+  display: inline-flex;
+  flex: 0 0 40px;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin: -4px -8px 0 0;
+  color: var(--color-charcoal-plum);
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.hogar-dialog__close:hover {
+  background: var(--color-warm-ivory);
+}
+
+.hogar-dialog__close:focus-visible {
+  outline: 3px solid var(--color-forest-ink);
+  outline-offset: 2px;
+}
+
+.hogar-dialog__body {
+  min-height: 0;
+  padding: 8px 24px 24px;
+  overflow-y: auto;
+}
+
+.hogar-dialog__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 24px 24px;
+  border-top: 1px solid var(--color-border-decorative);
+}
+
+@media (max-width: 767px) {
+  .hogar-dialog__header {
+    padding: 20px 20px 12px;
+  }
+
+  .hogar-dialog__title {
+    font-size: 22px;
+  }
+
+  .hogar-dialog__body {
+    padding: 8px 20px 20px;
+  }
+
+  .hogar-dialog__footer {
+    padding: 16px 20px 20px;
+  }
+}

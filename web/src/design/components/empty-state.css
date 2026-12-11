@@ -1,0 +1,38 @@
+.hogar-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 240px;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.hogar-empty-state__illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-forest-ink);
+}
+
+.hogar-empty-state__title {
+  margin: 0;
+  color: var(--color-charcoal-plum);
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.hogar-empty-state__description {
+  max-width: 480px;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.hogar-empty-state__action {
+  margin-top: 8px;
+}

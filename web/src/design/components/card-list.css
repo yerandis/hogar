@@ -1,0 +1,34 @@
+
+.hogar-card-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hogar-card-list__item {
+  min-width: 0;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-border-decorative);
+}
+
+.hogar-card-list__item:first-child {
+  padding-top: 0;
+}
+
+.hogar-card-list__item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.hogar-card-list__empty {
+  margin: 0;
+  padding: 32px 16px;
+  color: var(--color-muted);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+}

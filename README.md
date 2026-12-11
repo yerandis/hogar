@@ -136,6 +136,9 @@ npm run build
 
 - [Product Brief](PRODUCT_BRIEF.md)
 - [Architecture](ARCHITECTURE.md)
+- [Design Specification](docs/DESIGN_SPEC.md)
+- [Compatibility Model](docs/COMPATIBILITY_MODEL.md) *(Extended MVP, proposed)*
+- [Architecture Extension](docs/ARCHITECTURE_EXTENSION.md) *(Extended MVP, proposed)*
 - [Design System](DESIGN_SYSTEM.md)
 - [Development Plan](DEVELOPMENT_PLAN.md)
 

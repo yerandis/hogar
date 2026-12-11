@@ -1,0 +1,36 @@
+.hogar-textarea {
+  width: 100%;
+  min-height: 140px;
+  padding: 14px 16px;
+  color: var(--color-charcoal-plum);
+  background: var(--color-soft-paper);
+  border: 1px solid var(--color-control-border);
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.hogar-textarea::placeholder {
+  color: var(--color-muted);
+  opacity: 1;
+}
+
+.hogar-textarea:focus-visible {
+  border: 2px solid var(--color-forest-ink);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(217 232 108 / 45%);
+}
+
+.hogar-textarea--error,
+.hogar-textarea--error:focus-visible {
+  border: 2px solid var(--color-error);
+  box-shadow: none;
+}
+
+.hogar-textarea:disabled {
+  color: var(--color-muted);
+  background: var(--color-neutral-fill);
+  cursor: not-allowed;
+}

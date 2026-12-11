@@ -1,0 +1,37 @@
+.hogar-breadcrumb {
+  width: 100%;
+}
+
+.hogar-breadcrumb__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+.hogar-breadcrumb__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-muted);
+}
+
+.hogar-breadcrumb__item a {
+  color: var(--color-forest-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hogar-breadcrumb__item [aria-current="page"] {
+  color: var(--color-charcoal-plum);
+  font-weight: 600;
+}
+
+.hogar-breadcrumb__separator {
+  color: var(--color-muted);
+}

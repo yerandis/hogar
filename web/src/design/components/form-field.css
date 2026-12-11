@@ -1,0 +1,32 @@
+.hogar-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.hogar-form-field__label {
+  color: var(--color-charcoal-plum);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hogar-form-field__required {
+  color: var(--color-error);
+}
+
+.hogar-form-field__hint,
+.hogar-form-field__error {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.hogar-form-field__hint {
+  color: var(--color-muted);
+}
+
+.hogar-form-field__error {
+  color: var(--color-error);
+}

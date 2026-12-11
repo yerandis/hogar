@@ -1,0 +1,77 @@
+.hogar-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--color-soft-paper);
+  border: 1px solid var(--color-border-decorative);
+  border-radius: 8px;
+}
+
+.hogar-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+.hogar-table__caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.hogar-table thead {
+  background: var(--color-admin-canvas);
+}
+
+.hogar-table__cell {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--color-border-decorative);
+  vertical-align: middle;
+}
+
+.hogar-table th {
+  color: var(--color-charcoal-plum);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.hogar-table td {
+  color: var(--color-charcoal-plum);
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.hogar-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.hogar-table tbody tr:hover {
+  background: var(--color-row-hover);
+}
+
+.hogar-table__cell--left {
+  text-align: left;
+}
+
+.hogar-table__cell--center {
+  text-align: center;
+}
+
+.hogar-table__cell--right {
+  text-align: right;
+}
+
+.hogar-table__empty {
+  padding: 32px 16px;
+  color: var(--color-muted);
+  text-align: center;
+}

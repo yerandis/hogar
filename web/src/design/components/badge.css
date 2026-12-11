@@ -1,0 +1,83 @@
+﻿.hogar-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 24px;
+  padding: 3px 10px;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.hogar-badge--neutral {
+  color: var(--color-charcoal-plum);
+  background: var(--color-neutral-fill);
+}
+
+.hogar-badge--category {
+  color: var(--color-forest-ink);
+  background: var(--color-lime-cream);
+}
+
+.hogar-badge--success {
+  color: var(--color-forest-ink);
+  background: var(--color-request-evaluation-bg);
+}
+
+.hogar-badge--warning {
+  color: var(--color-request-review-text);
+  background: var(--color-request-review-bg);
+}
+
+.hogar-badge--error {
+  color: var(--color-request-rejected-text);
+  background: var(--color-request-rejected-bg);
+}
+
+/* Request status badges */
+
+.hogar-status-badge {
+  gap: 6px;
+}
+
+.hogar-status-badge__indicator {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.hogar-status-badge--new {
+  color: var(--color-request-new-text);
+  background: var(--color-request-new-bg);
+}
+
+.hogar-status-badge--review {
+  color: var(--color-request-review-text);
+  background: var(--color-request-review-bg);
+}
+
+.hogar-status-badge--evaluation {
+  color: var(--color-request-evaluation-text);
+  background: var(--color-request-evaluation-bg);
+}
+
+.hogar-status-badge--approved {
+  color: var(--color-request-approved-text);
+  background: var(--color-request-approved-bg);
+}
+
+.hogar-status-badge--rejected {
+  color: var(--color-request-rejected-text);
+  background: var(--color-request-rejected-bg);
+}
+
+.hogar-status-badge--closed {
+  color: var(--color-request-closed-text);
+  background: var(--color-request-closed-bg);
+}

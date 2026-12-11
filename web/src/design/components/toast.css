@@ -1,0 +1,95 @@
+
+.hogar-toast {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  color: var(--color-charcoal-plum);
+  background: var(--color-soft-paper);
+  border: 1px solid var(--color-border-decorative);
+  border-left: 4px solid var(--color-forest-ink);
+  border-radius: 8px;
+  font-family: var(--font-sans);
+}
+
+.hogar-toast--success {
+  border-left-color: var(--color-forest-ink);
+}
+
+.hogar-toast--error {
+  border-left-color: var(--color-error);
+}
+
+.hogar-toast--warning {
+  background: var(--color-note-fill);
+  border-color: var(--color-note-border);
+  border-left-width: 4px;
+}
+
+.hogar-toast--info {
+  border-left-color: var(--color-forest-ink);
+}
+
+.hogar-toast__symbol {
+  display: inline-flex;
+  flex: 0 0 24px;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: var(--color-forest-ink);
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.hogar-toast--error .hogar-toast__symbol {
+  color: var(--color-error);
+}
+
+.hogar-toast__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.hogar-toast__title {
+  margin: 0 0 4px;
+  color: var(--color-charcoal-plum);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.hogar-toast__message {
+  color: var(--color-charcoal-plum);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.hogar-toast__close {
+  display: inline-flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: -4px -4px 0 0;
+  color: var(--color-muted);
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.hogar-toast__close:hover {
+  color: var(--color-charcoal-plum);
+  background: var(--color-warm-ivory);
+}
+
+.hogar-toast__close:focus-visible {
+  outline: 3px solid var(--color-forest-ink);
+  outline-offset: 2px;
+}

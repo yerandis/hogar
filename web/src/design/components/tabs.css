@@ -1,0 +1,67 @@
+.hogar-tabs {
+  width: 100%;
+}
+
+.hogar-tabs__list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 48px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--color-border-decorative);
+}
+
+.hogar-tabs__tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 4px;
+  flex: 0 0 auto;
+  color: var(--color-muted);
+  background: transparent;
+  border: 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hogar-tabs__tab[aria-selected="true"] {
+  color: var(--color-forest-ink);
+}
+
+.hogar-tabs__tab[aria-selected="true"]::after {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 3px;
+  background: var(--color-persimmon-deep);
+  content: "";
+}
+
+.hogar-tabs__tab:hover:not(:disabled) {
+  color: var(--color-forest-ink);
+}
+
+.hogar-tabs__tab:focus-visible {
+  outline: 3px solid var(--color-lime-cream);
+  outline-offset: -3px;
+}
+
+.hogar-tabs__tab:disabled {
+  color: var(--color-muted);
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.hogar-tabs__panel {
+  padding-top: 24px;
+}
+
+.hogar-tabs__panel:focus-visible {
+  outline: 2px solid var(--color-forest-ink);
+  outline-offset: 3px;
+}

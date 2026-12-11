@@ -1,0 +1,70 @@
+.hogar-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-family: var(--font-sans);
+}
+
+.hogar-pagination__pages {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hogar-pagination__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hogar-pagination__page,
+.hogar-pagination__arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 10px;
+  color: var(--color-charcoal-plum);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hogar-pagination__arrow {
+  border-color: var(--color-control-border);
+}
+
+.hogar-pagination__page:hover:not(:disabled),
+.hogar-pagination__arrow:hover:not(:disabled) {
+  background: var(--color-warm-ivory);
+}
+
+.hogar-pagination__page[aria-current="page"] {
+  color: var(--color-soft-paper);
+  background: var(--color-forest-ink);
+}
+
+.hogar-pagination__page:focus-visible,
+.hogar-pagination__arrow:focus-visible {
+  outline: 3px solid var(--color-lime-cream);
+  outline-offset: 2px;
+}
+
+.hogar-pagination__page:disabled,
+.hogar-pagination__arrow:disabled {
+  color: var(--color-muted);
+  background: var(--color-neutral-fill);
+  cursor: not-allowed;
+}
+
+.hogar-pagination__ellipsis {
+  padding: 0 4px;
+  color: var(--color-muted);
+}

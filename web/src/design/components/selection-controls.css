@@ -1,0 +1,120 @@
+.hogar-choice {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 44px;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.hogar-choice__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+  border: 0;
+}
+
+.hogar-choice__indicator {
+  display: inline-flex;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+  background: var(--color-soft-paper);
+  border: 1.5px solid var(--color-control-border);
+  transition:
+    background-color 150ms ease-out,
+    border-color 150ms ease-out;
+}
+
+.hogar-choice__indicator--checkbox {
+  border-radius: 5px;
+}
+
+.hogar-choice__indicator--checkbox svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--color-soft-paper);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+}
+
+.hogar-choice__indicator--radio {
+  border-radius: 50%;
+}
+
+.hogar-choice__indicator--radio span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-soft-paper);
+  opacity: 0;
+}
+
+.hogar-choice__input:checked + .hogar-choice__indicator {
+  background: var(--color-forest-ink);
+  border-color: var(--color-forest-ink);
+}
+
+.hogar-choice__input:checked
+  + .hogar-choice__indicator--checkbox
+  svg {
+  opacity: 1;
+}
+
+.hogar-choice__input:checked
+  + .hogar-choice__indicator--radio
+  span {
+  opacity: 1;
+}
+
+.hogar-choice__input:focus-visible + .hogar-choice__indicator {
+  outline: 3px solid var(--color-lime-cream);
+  outline-offset: 3px;
+}
+
+.hogar-choice__input:disabled + .hogar-choice__indicator {
+  background: var(--color-neutral-fill);
+  border-color: var(--color-neutral-fill);
+}
+
+.hogar-choice__input:disabled ~ .hogar-choice__content {
+  color: var(--color-muted);
+  cursor: not-allowed;
+}
+
+.hogar-choice:has(.hogar-choice__input:disabled) {
+  cursor: not-allowed;
+}
+
+.hogar-choice__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.hogar-choice__label {
+  color: var(--color-charcoal-plum);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.hogar-choice__description {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.45;
+}

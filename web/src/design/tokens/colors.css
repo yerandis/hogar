@@ -1,0 +1,89 @@
+﻿@theme {
+  /* Brand */
+  --color-forest-ink: #254C3D;
+  --color-warm-ivory: #F4EBDD;
+  --color-soft-paper: #FFFCF7;
+  --color-charcoal-plum: #342D35;
+  --color-soft-persimmon: #F07855;
+  --color-lime-cream: #D9E86C;
+
+  /* Functional */
+  --color-persimmon-deep: #B5411F;
+  --color-muted: #6A5F69;
+  --color-control-border: #8C8173;
+  --color-border-decorative: #D9CCB6;
+  --color-error: #A32A2A;
+  --color-admin-canvas: #F7F3EC;
+  --color-row-hover: #F1EADD;
+  --color-neutral-fill: #E8E2D8;
+  --color-note-fill: #FFF4CC;
+  --color-note-border: #D9C27A;
+
+  /* Request states */
+  --color-request-new-bg: #FBE3DA;
+  --color-request-new-text: #8F3217;
+  --color-request-review-bg: #F5E9B8;
+  --color-request-review-text: #5E4600;
+  --color-request-evaluation-bg: #DCE8E0;
+  --color-request-evaluation-text: #1D4333;
+  --color-request-approved-bg: #254C3D;
+  --color-request-approved-text: #FFFCF7;
+  --color-request-rejected-bg: #F0DADA;
+  --color-request-rejected-text: #7A1F1F;
+  --color-request-closed-bg: #E8E2D8;
+  --color-request-closed-text: #4A4249;
+
+  /* Animal registry states */
+  --color-registry-draft: #4A4249;
+  --color-registry-published: #254C3D;
+  --color-registry-archived: #6A5F69;
+
+  /* Animal availability states */
+  --color-availability-available-bg: #D9E86C;
+  --color-availability-available-text: #254C3D;
+  --color-availability-in-process-bg: #E8E2D8;
+  --color-availability-in-process-text: #342D35;
+  --color-availability-adopted-bg: #254C3D;
+  --color-availability-adopted-text: #FFFCF7;
+
+  /* Layout */
+  --spacing: 4px;
+  --breakpoint-*: initial;
+  --breakpoint-xs: 375px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+
+  /* Shape and depth */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+  --shadow-overlay: 0 8px 24px rgba(52, 45, 53, 0.14);
+}
+
+@theme inline {
+  --color-meter-track: var(--color-neutral-fill);
+  --color-meter-fill: var(--color-forest-ink);
+  --color-callout-important-border: var(--color-persimmon-deep);
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  --motion-fast: 150ms;
+  --motion-normal: 200ms;
+  --motion-ease: ease-out;
+  --motion-reveal: 700ms;
+  --motion-ease-reveal: cubic-bezier(0.22, 0.8, 0.3, 1);
+}

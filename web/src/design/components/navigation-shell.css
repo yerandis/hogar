@@ -1,0 +1,131 @@
+
+.hogar-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-family: var(--font-sans);
+}
+
+.hogar-shell--public {
+  color: var(--color-charcoal-plum);
+  background: var(--color-warm-ivory);
+}
+
+.hogar-shell--admin {
+  color: var(--color-charcoal-plum);
+  background: var(--color-admin-canvas);
+}
+
+.hogar-shell__skip-link {
+  position: absolute;
+  z-index: 100;
+  top: 8px;
+  left: 8px;
+  padding: 12px 16px;
+  color: var(--color-soft-paper);
+  background: var(--color-forest-ink);
+  border-radius: 8px;
+  font-weight: 700;
+  transform: translateY(-150%);
+}
+
+.hogar-shell__skip-link:focus {
+  transform: translateY(0);
+}
+
+.hogar-shell__header {
+  width: 100%;
+  border-bottom: 1px solid var(--color-border-decorative);
+}
+
+.hogar-shell--public .hogar-shell__header {
+  background: var(--color-warm-ivory);
+}
+
+.hogar-shell--admin .hogar-shell__header {
+  color: var(--color-soft-paper);
+  background: var(--color-forest-ink);
+  border-bottom: 0;
+}
+
+.hogar-shell__header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  width: min(100% - 64px, 1240px);
+  min-height: 76px;
+  margin-inline: auto;
+}
+
+.hogar-shell__brand {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  min-width: 0;
+}
+
+.hogar-shell__navigation {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  min-width: 0;
+}
+
+.hogar-shell__actions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.hogar-shell__main {
+  flex: 1;
+  width: min(100% - 64px, 1240px);
+  margin-inline: auto;
+  padding-block: 48px;
+}
+
+.hogar-shell__footer {
+  width: 100%;
+  padding: 24px 32px;
+  border-top: 1px solid var(--color-border-decorative);
+}
+
+@media (max-width: 767px) {
+  .hogar-shell__header-inner {
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    width: calc(100% - 40px);
+    padding-block: 16px;
+  }
+
+  .hogar-shell__brand {
+    flex: 1;
+  }
+
+  .hogar-shell__navigation {
+    order: 3;
+    justify-content: flex-start;
+    width: 100%;
+    padding-block: 8px;
+    overflow-x: auto;
+  }
+
+  .hogar-shell__actions {
+    gap: 8px;
+  }
+
+  .hogar-shell__main {
+    width: calc(100% - 40px);
+    padding-block: 32px;
+  }
+
+  .hogar-shell__footer {
+    padding: 20px;
+  }
+}
